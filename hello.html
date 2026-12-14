@@ -3,17 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>중앙고등학교 바이브코딩 시작!</title>
+  <title>마산중앙고등학교 바이브코딩 시작!</title>
   <style>
     body { min-height: 100vh; margin: 0; display: grid; place-content: center; text-align: center; background: #0f172a; color: white; font-family: sans-serif; }
   </style>
 </head>
 <body>
   <main>
-    <h1>중앙고등학교 바이브코딩 시작!</h1>
-    <p>내 이름: [홍길동]</p>
-    <button onclick="document.getElementById('resolve').textContent = '오늘도 1% 성장!'">오늘의 각오</button>
+    <h1>마산중앙고등학교 바이브코딩 시작!</h1>
+    <p>내 이름: [정민규]</p>
+    <button onclick="document.getElementById('resolve').textContent = '시간은 우리를 붙잡지 않는다'">오늘의 각오</button>
     <p id="resolve"></p>
+    <p id="count">누른 횟수: 0회</p>
   </main>
+  <script>
+    let clickCount = 0;
+    document.querySelector('button').addEventListener('click', () => {
+      document.getElementById('count').textContent = `누른 횟수: ${++clickCount}회`;
+    });
+  </script>
 </body>
 </html>
